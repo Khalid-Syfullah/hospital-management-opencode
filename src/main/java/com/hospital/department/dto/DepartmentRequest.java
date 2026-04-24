@@ -1,0 +1,29 @@
+package com.hospital.department.dto;
+
+import jakarta.validation.constraints.NotBlank;
+import lombok.AllArgsConstructor;
+import lombok.Builder;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+import java.util.UUID;
+
+@Data
+@Builder
+@NoArgsConstructor
+@AllArgsConstructor
+public class DepartmentRequest {
+
+    @NotBlank(message = "Department name is required")
+    private String name;
+
+    private String description;
+
+    private String location;
+
+    private String phoneNumber;
+
+    private String email;
+
+    private UUID headOfDepartmentId;
+}
